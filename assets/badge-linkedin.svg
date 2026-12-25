@@ -1,10 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="184" height="38" viewBox="0 0 184 38" role="img" aria-label="LinkedIn de Gabriell Rodrigues">
-  <title>LinkedIn — Gabriell Rodrigues</title>
-  <rect x="1" y="1" width="182" height="36" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
-  <rect x="1" y="1" width="38" height="36" rx="10" fill="#0a66c2" />
-  <rect x="29" y="1" width="10" height="36" fill="#0a66c2" />
-  <!-- LinkedIn 'in' vector icon -->
-  <path fill="#ffffff" d="M15.2 15.8h2.8v9h-2.8v-9zm1.4-4.4c.9 0 1.6.7 1.6 1.6s-.7 1.6-1.6 1.6-1.6-.7-1.6-1.6.7-1.6 1.6-1.6zm3.6 4.4h2.7v1.2h.04c.38-.7 1.3-1.45 2.68-1.45 2.86 0 3.38 1.88 3.38 4.33v4.92h-2.8v-4.36c0-1.04-.02-2.38-1.45-2.38-1.45 0-1.67 1.13-1.67 2.3v4.44h-2.88v-9z" />
-  <text x="51" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f0f6fc">LinkedIn</text>
-  <text x="51" y="29" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#58a6ff">/in/G-abriell ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="28" viewBox="0 0 118 28" role="img" aria-label="LINKEDIN">
+  <title>LINKEDIN</title>
+  <rect width="118" height="28" fill="#00FFFF" />
+  <path fill="#111827" d="M12.2 11.4h2.5v7.8h-2.5v-7.8zm1.25-3.8c.8 0 1.45.65 1.45 1.45s-.65 1.45-1.45 1.45-1.45-.65-1.45-1.45.65-1.45 1.45-1.45zm3.15 3.8h2.4v1.07h.03c.33-.63 1.15-1.3 2.37-1.3 2.53 0 3 1.67 3 3.84v4.19h-2.5v-3.72c0-.89-.02-2.03-1.24-2.03-1.24 0-1.43.97-1.43 1.97v3.78H16.6v-7.8z" />
+  <text x="69" y="17.8" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#111827">LINKEDIN</text>
 </svg>
