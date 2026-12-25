@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="438" viewBox="0 0 860 438" role="img" aria-label="Projetos em destaque de Gabriell Rodrigues">
+  <title>Projetos em destaque — Gabriell Rodrigues</title>
+  <defs>
+    <clipPath id="proj-clip">
+      <rect x="2" y="2" width="856" height="434" rx="16" />
+    </clipPath>
+    <linearGradient id="proj-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="54%" stop-color="#141a24" />
+      <stop offset="100%" stop-color="#0b0f17" />
+    </linearGradient>
+    <radialGradient id="proj-orb-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#58a6ff" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="proj-orb-purple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.26" />
+      <stop offset="60%" stop-color="#a371f7" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="proj-orb-green" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.24" />
+      <stop offset="60%" stop-color="#3fb950" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="proj-orb-teal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.24" />
+      <stop offset="60%" stop-color="#2dd4bf" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#proj-clip)">
+    <rect x="2" y="2" width="856" height="434" fill="url(#proj-bg)" />
+    <ellipse cx="170" cy="110" rx="220" ry="170" fill="url(#proj-orb-blue)" />
+    <ellipse cx="690" cy="115" rx="220" ry="170" fill="url(#proj-orb-purple)" />
+    <ellipse cx="190" cy="340" rx="220" ry="160" fill="url(#proj-orb-green)" />
+    <ellipse cx="680" cy="345" rx="220" ry="160" fill="url(#proj-orb-teal)" />
+
+    <!-- Section Header -->
+    <text x="30" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2" fill="#58a6ff">PROJECTS.LAUNCHPAD</text>
+    <text x="218" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">./projects.sh --featured</text>
+    <text x="830" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">4 projetos selecionados</text>
+    <line x1="28" y1="52" x2="832" y2="52" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="1.2" />
+
+    <!-- CARD 1: nexus-fitness -->
+    <g transform="translate(28, 68)">
+      <rect width="394" height="168" rx="13" fill="#090d13" fill-opacity="0.76" stroke="#58a6ff" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.45;0.82;0.45" dur="4.6s" repeatCount="indefinite" />
+      </rect>
+      <path d="M0 13 a13 13 0 0 1 13 -13 h368 a13 13 0 0 1 13 13 v17 h-394 z" fill="#58a6ff" fill-opacity="0.08" />
+      <line x1="0" y1="30" x2="394" y2="30" stroke="#58a6ff" stroke-opacity="0.35" />
+      <text x="16" y="19.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e"><tspan fill="#58a6ff">●</tspan> ~/workspace/nexus-fitness</text>
+      <text x="366" y="19.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#8b949e">PRIVADO</text>
+      <circle cx="378" cy="15.5" r="3.8" fill="#58a6ff">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+
+      <text x="18" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16.5" font-weight="700" fill="#f0f6fc">nexus-fitness<tspan fill="#58a6ff"> _<animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite" /></tspan></text>
+      <text x="18" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#9ca3af">Plataforma de gestão para academias, estúdios e</text>
+      <text x="18" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#9ca3af">personal trainers com CRM, treinos, loja e perfis.</text>
+
+      <!-- Stack Pills -->
+      <g transform="translate(18, 110)">
+        <rect x="0" y="0" width="64" height="20" rx="10" fill="#58a6ff" fill-opacity="0.14" stroke="#58a6ff" stroke-opacity="0.4" />
+        <text x="32" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">React 18</text>
+
+        <rect x="70" y="0" width="76" height="20" rx="10" fill="#58a6ff" fill-opacity="0.14" stroke="#58a6ff" stroke-opacity="0.4" />
+        <text x="108" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">TypeScript</text>
+
+        <rect x="152" y="0" width="66" height="20" rx="10" fill="#58a6ff" fill-opacity="0.14" stroke="#58a6ff" stroke-opacity="0.4" />
+        <text x="185" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">Tailwind</text>
+
+        <rect x="224" y="0" width="76" height="20" rx="10" fill="#58a6ff" fill-opacity="0.14" stroke="#58a6ff" stroke-opacity="0.4" />
+        <text x="262" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">Playwright</text>
+
+        <rect x="306" y="0" width="50" height="20" rx="10" fill="#58a6ff" fill-opacity="0.14" stroke="#58a6ff" stroke-opacity="0.4" />
+        <text x="331" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">Vitest</text>
+      </g>
+
+      <text x="18" y="152" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e"><tspan fill="#58a6ff">◆</tspan> Domínio tipado · Controle de acesso RBAC · E2E</text>
+    </g>
+
+    <!-- CARD 2: recorre-ia -->
+    <g transform="translate(438, 68)">
+      <rect width="394" height="168" rx="13" fill="#090d13" fill-opacity="0.76" stroke="#a371f7" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.45;0.82;0.45" dur="4.6s" begin="1.1s" repeatCount="indefinite" />
+      </rect>
+      <path d="M0 13 a13 13 0 0 1 13 -13 h368 a13 13 0 0 1 13 13 v17 h-394 z" fill="#a371f7" fill-opacity="0.08" />
+      <line x1="0" y1="30" x2="394" y2="30" stroke="#a371f7" stroke-opacity="0.35" />
+      <text x="16" y="19.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e"><tspan fill="#a371f7">●</tspan> G-abriell/recorre-ia</text>
+      <text x="366" y="19.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#3fb950">PÚBLICO</text>
+      <circle cx="378" cy="15.5" r="3.8" fill="#3fb950">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.9s" repeatCount="indefinite" />
+      </circle>
+
+      <text x="18" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16.5" font-weight="700" fill="#f0f6fc">recorre-ia<tspan fill="#a371f7"> _<animate attributeName="opacity" values="1;0;1" dur="1.2s" begin="0.3s" repeatCount="indefinite" /></tspan></text>
+      <text x="18" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#9ca3af">Assistente jurídico com IA generativa e pipeline RAG</text>
+      <text x="18" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#9ca3af">baseado no CONTRAN para recursos de multas.</text>
+
+      <!-- Stack Pills -->
+      <g transform="translate(18, 110)">
+        <rect x="0" y="0" width="56" height="20" rx="10" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.4" />
+        <text x="28" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">Python</text>
+
+        <rect x="62" y="0" width="60" height="20" rx="10" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.4" />
+        <text x="92" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">FastAPI</text>
+
+        <rect x="128" y="0" width="72" height="20" rx="10" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.4" />
+        <text x="164" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">Llama 3.3</text>
+
+        <rect x="206" y="0" width="46" height="20" rx="10" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.4" />
+        <text x="229" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">RAG</text>
+
+        <rect x="258" y="0" width="56" height="20" rx="10" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.4" />
+        <text x="286" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">SQLite</text>
+      </g>
+
+      <text x="18" y="152" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e"><tspan fill="#a371f7">↗</tspan> github.com/G-abriell/recorre-ia</text>
+    </g>
+
+    <!-- CARD 3: filasaude -->
+    <g transform="translate(28, 250)">
+      <rect width="394" height="168" rx="13" fill="#090d13" fill-opacity="0.76" stroke="#3fb950" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.45;0.82;0.45" dur="4.6s" begin="2.2s" repeatCount="indefinite" />
+      </rect>
+      <path d="M0 13 a13 13 0 0 1 13 -13 h368 a13 13 0 0 1 13 13 v17 h-394 z" fill="#3fb950" fill-opacity="0.08" />
+      <line x1="0" y1="30" x2="394" y2="30" stroke="#3fb950" stroke-opacity="0.35" />
+      <text x="16" y="19.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e"><tspan fill="#3fb950">●</tspan> ~/workspace/filasaude</text>
+      <text x="366" y="19.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#8b949e">PRIVADO · PBL</text>
+      <circle cx="378" cy="15.5" r="3.8" fill="#3fb950">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2.3s" repeatCount="indefinite" />
+      </circle>
+
+      <text x="18" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16.5" font-weight="700" fill="#f0f6fc">filasaude<tspan fill="#3fb950"> _<animate attributeName="opacity" values="1;0;1" dur="1.2s" begin="0.6s" repeatCount="indefinite" /></tspan></text>
+      <text x="18" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#9ca3af">Gestão de acolhimento, triagem, filas de atendimento</text>
+      <text x="18" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#9ca3af">e registro clínico restrito para unidades de saúde.</text>
+
+      <!-- Stack Pills -->
+      <g transform="translate(18, 110)">
+        <rect x="0" y="0" width="60" height="20" rx="10" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.4" />
+        <text x="30" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">Java 21</text>
+
+        <rect x="66" y="0" width="84" height="20" rx="10" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.4" />
+        <text x="108" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">Spring Boot</text>
+
+        <rect x="156" y="0" width="80" height="20" rx="10" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.4" />
+        <text x="196" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">PostgreSQL</text>
+
+        <rect x="242" y="0" width="74" height="20" rx="10" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.4" />
+        <text x="279" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">Thymeleaf</text>
+      </g>
+
+      <text x="18" y="152" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e"><tspan fill="#3fb950">◆</tspan> Máquina de estados · Sigilo clínico · Migrations</text>
+    </g>
+
+    <!-- CARD 4: appointment-system -->
+    <g transform="translate(438, 250)">
+      <rect width="394" height="168" rx="13" fill="#090d13" fill-opacity="0.76" stroke="#2dd4bf" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.45;0.82;0.45" dur="4.6s" begin="3.3s" repeatCount="indefinite" />
+      </rect>
+      <path d="M0 13 a13 13 0 0 1 13 -13 h368 a13 13 0 0 1 13 13 v17 h-394 z" fill="#2dd4bf" fill-opacity="0.08" />
+      <line x1="0" y1="30" x2="394" y2="30" stroke="#2dd4bf" stroke-opacity="0.35" />
+      <text x="16" y="19.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e"><tspan fill="#2dd4bf">●</tspan> G-abriell/appointment-system</text>
+      <text x="366" y="19.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#3fb950">PÚBLICO</text>
+      <circle cx="378" cy="15.5" r="3.8" fill="#3fb950">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite" />
+      </circle>
+
+      <text x="18" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16.5" font-weight="700" fill="#f0f6fc">appointment-system<tspan fill="#2dd4bf"> _<animate attributeName="opacity" values="1;0;1" dur="1.2s" begin="0.9s" repeatCount="indefinite" /></tspan></text>
+      <text x="18" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#9ca3af">Sistema de agendamento para barbearias, reunindo</text>
+      <text x="18" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#9ca3af">área do cliente e painel administrativo de horários.</text>
+
+      <!-- Stack Pills -->
+      <g transform="translate(18, 110)">
+        <rect x="0" y="0" width="76" height="20" rx="10" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.4" />
+        <text x="38" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">JavaScript</text>
+
+        <rect x="82" y="0" width="54" height="20" rx="10" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.4" />
+        <text x="109" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">HTML5</text>
+
+        <rect x="142" y="0" width="50" height="20" rx="10" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.4" />
+        <text x="167" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">CSS3</text>
+
+        <rect x="198" y="0" width="90" height="20" rx="10" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.4" />
+        <text x="243" y="13.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#e6edf3">Painel Admin</text>
+      </g>
+
+      <text x="18" y="152" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e"><tspan fill="#2dd4bf">↗</tspan> github.com/G-abriell/appointment-system</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="856" height="434" rx="16" fill="none" stroke="#30363d" stroke-width="1.5" />
+</svg>

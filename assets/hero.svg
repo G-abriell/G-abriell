@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="268" viewBox="0 0 860 268" role="img" aria-label="Gabriell Rodrigues — Desenvolvedor de Software Full-Stack e IA Aplicada">
+  <title>Gabriell Rodrigues — Desenvolvedor de Software</title>
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="2" y="2" width="856" height="264" rx="16" />
+    </clipPath>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f17" />
+      <stop offset="52%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <radialGradient id="hero-orb-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#388bfd" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#388bfd" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#388bfd" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hero-orb-purple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#a371f7" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hero-orb-green" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#3fb950" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hero-accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#a371f7" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.85" />
+    </linearGradient>
+    <pattern id="hero-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.28" />
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <rect x="2" y="2" width="856" height="264" fill="url(#hero-bg)" />
+    <rect x="2" y="2" width="856" height="264" fill="url(#hero-grid)" />
+    <ellipse cx="140" cy="70" rx="230" ry="165" fill="url(#hero-orb-blue)" />
+    <ellipse cx="720" cy="65" rx="220" ry="160" fill="url(#hero-orb-purple)" />
+    <ellipse cx="470" cy="245" rx="260" ry="130" fill="url(#hero-orb-green)" />
+
+    <!-- Top Terminal Bar -->
+    <rect x="2" y="2" width="856" height="38" fill="#161b22" fill-opacity="0.9" />
+    <line x1="2" y1="40" x2="858" y2="40" stroke="#30363d" stroke-width="1" />
+    <rect x="2" y="39.5" width="856" height="1.2" fill="url(#hero-accent-line)" opacity="0.6" />
+
+    <!-- Window Dots -->
+    <circle cx="26" cy="21" r="5.5" fill="#ff5f56" />
+    <circle cx="44" cy="21" r="5.5" fill="#ffbd2e" />
+    <circle cx="62" cy="21" r="5.5" fill="#27c93f" />
+
+    <!-- Window Title -->
+    <text x="430" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">gabriell@github:~/profile — zsh</text>
+
+    <!-- Status Pill -->
+    <rect x="720" y="11" width="118" height="20" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+    <circle cx="734" cy="21" r="3.8" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="745" y="24.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#c9d1d9">ACTIVE · ADS</text>
+
+    <!-- Left Content -->
+    <text x="34" y="72" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#8b949e">
+      <tspan fill="#3fb950" font-weight="700">$</tspan>
+      <tspan fill="#58a6ff"> whoami</tspan>
+      <tspan fill="#8b949e"> --profile</tspan>
+      <tspan fill="#58a6ff" font-weight="700"> _<animate attributeName="opacity" values="1;0;1" dur="1.15s" repeatCount="indefinite" /></tspan>
+    </text>
+
+    <text x="34" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#f0f6fc">Gabriell Rodrigues</text>
+
+    <text x="34" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#58a6ff">Software Developer · Full-Stack Web &amp; IA Aplicada</text>
+
+    <text x="34" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#9ca3af">Estudante de Análise e Desenvolvimento de Sistemas. Desenvolvo aplicações</text>
+    <text x="34" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#9ca3af">com regras de negócio bem definidas, testes automatizados e IA generativa.</text>
+
+    <!-- Capability Pills -->
+    <g transform="translate(34, 214)">
+      <rect x="0" y="0" width="118" height="26" rx="13" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.4" />
+      <circle cx="14" cy="13" r="3.2" fill="#58a6ff" />
+      <text x="24" y="16.8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#e6edf3">Full-Stack</text>
+
+      <rect x="126" y="0" width="132" height="26" rx="13" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.4" />
+      <circle cx="140" cy="13" r="3.2" fill="#3fb950" />
+      <text x="150" y="16.8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#e6edf3">Java &amp; Python</text>
+
+      <rect x="266" y="0" width="116" height="26" rx="13" fill="#a371f7" fill-opacity="0.12" stroke="#a371f7" stroke-opacity="0.4" />
+      <circle cx="280" cy="13" r="3.2" fill="#a371f7" />
+      <text x="290" y="16.8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#e6edf3">LLMs &amp; RAG</text>
+
+      <rect x="390" y="0" width="128" height="26" rx="13" fill="#2dd4bf" fill-opacity="0.12" stroke="#2dd4bf" stroke-opacity="0.4" />
+      <circle cx="404" cy="13" r="3.2" fill="#2dd4bf" />
+      <text x="414" y="16.8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#e6edf3">Testes E2E</text>
+    </g>
+
+    <!-- Right System Telemetry Card -->
+    <g transform="translate(568, 56)">
+      <rect x="0" y="0" width="262" height="190" rx="12" fill="#0d1117" fill-opacity="0.78" stroke="#30363d" stroke-width="1" />
+      <path d="M0 12 a12 12 0 0 1 12 -12 h238 a12 12 0 0 1 12 12 v18 h-262 z" fill="#161b22" fill-opacity="0.9" />
+      <line x1="0" y1="30" x2="262" y2="30" stroke="#30363d" stroke-width="1" />
+      <text x="16" y="19.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#8b949e">RUNTIME.SNAPSHOT</text>
+      <circle cx="244" cy="15" r="3.5" fill="#58a6ff" />
+
+      <text x="16" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">formação</text>
+      <text x="246" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#e6edf3">ADS (Superior)</text>
+
+      <line x1="16" y1="68" x2="246" y2="68" stroke="#21262d" stroke-width="1" />
+
+      <text x="16" y="86" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">back-end</text>
+      <text x="246" y="86" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#3fb950">Spring · FastAPI</text>
+
+      <line x1="16" y1="98" x2="246" y2="98" stroke="#21262d" stroke-width="1" />
+
+      <text x="16" y="116" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">front-end</text>
+      <text x="246" y="116" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#58a6ff">React · TypeScript</text>
+
+      <line x1="16" y1="128" x2="246" y2="128" stroke="#21262d" stroke-width="1" />
+
+      <text x="16" y="146" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">ia &amp; dados</text>
+      <text x="246" y="146" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#a371f7">RAG · PostgreSQL</text>
+
+      <line x1="16" y1="158" x2="246" y2="158" stroke="#21262d" stroke-width="1" />
+
+      <text x="16" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">qualidade</text>
+      <text x="246" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#2dd4bf">Vitest · Playwright</text>
+    </g>
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="2" y="2" width="856" height="264" rx="16" fill="none" stroke="#30363d" stroke-width="1.5" />
+</svg>
