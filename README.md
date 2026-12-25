@@ -2,12 +2,12 @@
 
 <table width="100%">
 <tr>
-<td width="17%" align="center"><strong>Java</strong><br /><sub>back-end</sub></td>
-<td width="17%" align="center"><strong>TypeScript</strong><br /><sub>front-end</sub></td>
-<td width="17%" align="center"><strong>JavaScript</strong><br /><sub>front-end</sub></td>
-<td width="17%" align="center"><strong>Python</strong><br /><sub>back-end</sub></td>
-<td width="16%" align="center"><strong>SQL</strong><br /><sub>dados</sub></td>
-<td width="16%" align="center"><strong>React</strong><br /><sub>interfaces</sub></td>
+<td width="17%" align="center"><strong>&nbsp;&nbsp;Java&nbsp;&nbsp;</strong><br /><sub>back&#8209;end</sub></td>
+<td width="17%" align="center"><strong>TypeScript</strong><br /><sub>front&#8209;end</sub></td>
+<td width="17%" align="center"><strong>JavaScript</strong><br /><sub>front&#8209;end</sub></td>
+<td width="17%" align="center"><strong>&nbsp;Python&nbsp;</strong><br /><sub>back&#8209;end</sub></td>
+<td width="16%" align="center"><strong>&nbsp;&nbsp;&nbsp;SQL&nbsp;&nbsp;&nbsp;</strong><br /><sub>dados</sub></td>
+<td width="16%" align="center"><strong>&nbsp;&nbsp;React&nbsp;&nbsp;</strong><br /><sub>interfaces</sub></td>
 </tr>
 </table>
 
